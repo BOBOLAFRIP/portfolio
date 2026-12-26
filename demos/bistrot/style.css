@@ -1,0 +1,68 @@
+@font-face { font-family: Spartan; font-weight: 500; src: url(../../polices/spartan.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: Spartan; font-weight: 800; src: url(../../polices/spartan-gras.woff2) format("woff2"); font-display: swap; }
+@view-transition { navigation: auto; }
+:root { color-scheme: light; --bleu: #1437c4; --nuit: #0d2690; --jaune: #ffd21f; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; color: var(--nuit); background: #fff; font: 500 1.15rem/1.4 Spartan, "Century Gothic", sans-serif; overflow-x: clip; }
+h1, h2, h3, p, ul { margin: 0; padding: 0; }
+h1, h2, h3, b, .marque, .grand { font-weight: 800; }
+h1, h2 { line-height: .92; letter-spacing: -.035em; text-wrap: balance; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+
+header { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .6rem 5vw; }
+.marque { font-size: 1.35rem; letter-spacing: -.02em; text-decoration: none; }
+nav { display: flex; gap: 1.2rem; }
+nav a { padding: .6rem 0; text-decoration: none; }
+nav a:hover { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: .3em; }
+
+.une { background: var(--bleu); color: #fff; padding: 2.5rem 5vw 3rem; display: grid; gap: 2rem; align-items: center; }
+.une p { margin: 1.2rem 0 1.6rem; font-size: 1.3rem; max-width: 24ch; }
+h1 { font-size: clamp(3rem, 7.4vw, 6.5rem); }
+.bouton { display: inline-block; background: var(--jaune); color: var(--nuit); text-decoration: none; font-weight: 800; padding: .95rem 1.5rem .8rem; border-radius: 99px; transition: transform .2s; }
+.bouton:hover { transform: rotate(-2deg) scale(1.05); }
+.assiette { width: min(100%, 32rem); justify-self: center; overflow: visible; }
+.poisson { transform-origin: 250px 250px; transform: rotate(-14deg); }
+.citron { transform: translate(var(--x), var(--y)); }
+.vagues { height: 22px; background: radial-gradient(circle at 22px -8px, var(--bleu) 24px, transparent 25px) 0 0 / 44px 22px repeat-x; }
+
+.carte { padding: 4rem 5vw; max-width: 80rem; margin: auto; }
+h2 { font-size: clamp(2.6rem, 6vw, 4.5rem); }
+fieldset { border: 0; margin: 1.5rem 0 2rem; padding: 0; display: flex; gap: .5rem; }
+legend { padding: 0 0 .6rem; }
+fieldset input { position: absolute; opacity: 0; }
+fieldset label { border: 3px solid var(--bleu); color: var(--bleu); border-radius: 99px; padding: .7rem 1.4rem .55rem; font-weight: 800; cursor: pointer; transition: background .2s, color .2s; }
+fieldset input:checked + label { background: var(--bleu); color: #fff; }
+fieldset input:focus-visible + label { outline: 3px solid var(--nuit); outline-offset: 3px; }
+ul { list-style: none; display: grid; gap: 0 5vw; }
+li { display: grid; grid-template-columns: 1fr auto; gap: .1rem 1rem; border-top: 3px solid var(--bleu); padding: 1.1rem 0 1.3rem; }
+li h3, li b { font-size: 1.6rem; line-height: 1.1; letter-spacing: -.02em; }
+li p { grid-column: 1 / -1; }
+.carte:has(#midi:checked) .pour-soir, .carte:has(#soir:checked) .pour-midi { display: none; }
+
+.venir { background: var(--jaune); padding: 4rem 5vw; display: grid; gap: 2rem; }
+.venir h3 { font-size: 1.15rem; }
+.venir p { font-size: 1.3rem; }
+.venir .grand { font-size: 2.2rem; letter-spacing: -.03em; line-height: 1.2; }
+footer { background: var(--nuit); color: #fff; padding: 1.4rem 5vw; font-size: 1rem; }
+
+@media (min-width: 740px) {
+  .une { grid-template-columns: 1.15fr 1fr; padding-block: 3rem; }
+  ul { grid-template-columns: 1fr 1fr; }
+  .venir { grid-template-columns: 1.6fr 1fr 1fr; align-items: end; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .poisson { animation: nage 4s ease-in-out infinite alternate; }
+  .queue { transform-origin: 366px 250px; animation: queue .9s ease-in-out infinite alternate; }
+  .citron { animation: roule 26s linear infinite; }
+  .vagues { animation: vagues 3s linear infinite; }
+  li { animation: arrive .5s cubic-bezier(.2, .8, .2, 1) both; }
+  li:nth-child(2) { animation-delay: .07s; } li:nth-child(3) { animation-delay: .14s; } li:nth-child(4) { animation-delay: .21s; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } @view-transition { navigation: none; } }
+@keyframes nage { from { transform: rotate(-17deg) translateX(-5px); } to { transform: rotate(-9deg) translateX(7px); } }
+@keyframes queue { from { transform: scaleX(1) skewY(-5deg); } to { transform: scaleX(.82) skewY(6deg); } }
+@keyframes roule { to { transform: translate(var(--x), var(--y)) rotate(1turn); } }
+@keyframes vagues { to { background-position-x: 44px; } }
+@keyframes arrive { from { opacity: 0; transform: translateY(1.2rem); } }

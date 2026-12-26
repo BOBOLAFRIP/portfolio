@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bistrot Marée, site de démonstration</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231437c4'/%3E%3Ctext x='16' y='23' font-size='20' font-family='serif' text-anchor='middle' fill='white'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="marque" href="#haut">Bistrot Marée</a>
+  <nav><a href="#carte">La carte</a><a href="#venir">Venir</a></nav>
+</header>
+
+<main id="haut">
+  <section class="une">
+    <div>
+      <h1>Pêché ce matin, grillé ce midi</h1>
+      <p>Une carte courte, qui change avec le retour des bateaux.</p>
+      <a class="bouton" href="#carte">Voir la carte</a>
+    </div>
+    <svg class="assiette" viewBox="0 0 500 500" role="img" aria-label="Un poisson et des rondelles de citron dans une assiette">
+      <circle cx="250" cy="250" r="238" fill="#fff"/>
+      <circle cx="250" cy="250" r="222" fill="none" stroke="#1437c4" stroke-width="5"/>
+      <circle cx="250" cy="250" r="204" fill="none" stroke="#1437c4" stroke-width="15" stroke-dasharray="15 17.04"/>
+      <circle cx="250" cy="250" r="180" fill="#dfe7ff"/>
+      <g class="citron" style="--x:345px;--y:345px"><circle r="46" fill="#ffd21f"/><circle r="38" fill="#fff6bf"/><path d="M0-34V34M-29-17L29 17M-29 17L29-17" stroke="#ffd21f" stroke-width="6"/></g>
+      <g class="citron" style="--x:163px;--y:148px"><circle r="36" fill="#ffd21f"/><circle r="29" fill="#fff6bf"/><path d="M0-26V26M-22-13L22 13M-22 13L22-13" stroke="#ffd21f" stroke-width="5"/></g>
+      <g class="poisson">
+        <path class="queue" d="M362 250C392 236 416 204 428 186C432 226 432 274 428 314C416 296 392 264 362 250Z" fill="#0d2690"/>
+        <path d="M205 190C235 150 290 158 312 194Z" fill="#0d2690"/>
+        <path d="M80 254C130 176 270 158 376 250C270 342 130 332 80 254Z" fill="#1437c4"/>
+        <path d="M84 262C150 322 270 330 366 258C262 296 160 300 84 262Z" fill="#9db4ff"/>
+        <path d="M168 200C190 232 190 276 168 308" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+        <g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M212 218q14 14 0 28M250 214q14 14 0 28M288 222q14 14 0 28M231 252q14 14 0 28M269 250q14 14 0 28"/></g>
+        <circle cx="130" cy="238" r="12" fill="#fff"/><circle cx="128" cy="238" r="6" fill="#0d2690"/>
+      </g>
+    </svg>
+  </section>
+  <div class="vagues" aria-hidden="true"></div>
+
+  <section class="carte" id="carte">
+    <h2>La carte</h2>
+    <fieldset>
+      <legend>Vous venez pour</legend>
+      <input type="radio" name="service" id="midi" checked><label for="midi">Le midi</label>
+      <input type="radio" name="service" id="soir"><label for="soir">Le soir</label>
+    </fieldset>
+    <ul class="pour-midi">
+      <li><h3>Soupe de poissons</h3><b>9 €</b><p>Rouille maison, croûtons à l’ail</p></li>
+      <li><h3>Sardines grillées</h3><b>14 €</b><p>Citron, gros sel, salade d’herbes</p></li>
+      <li><h3>Merlu rôti</h3><b>17 €</b><p>Fenouil fondant, beurre blanc</p></li>
+      <li><h3>Riz au lait</h3><b>6 €</b><p>Caramel au beurre salé</p></li>
+    </ul>
+    <ul class="pour-soir">
+      <li><h3>Six huîtres</h3><b>15 €</b><p>Vinaigre à l’échalote, pain de seigle</p></li>
+      <li><h3>Poulpe à la braise</h3><b>21 €</b><p>Pommes de terre fumées, paprika</p></li>
+      <li><h3>Bar entier, pour deux</h3><b>48 €</b><p>Cuit sur l’arête, légumes grillés</p></li>
+      <li><h3>Tarte au citron</h3><b>8 €</b><p>Meringue passée à la flamme</p></li>
+    </ul>
+  </section>
+
+  <section class="venir" id="venir">
+    <h2>On vous garde une table ?</h2>
+    <div><h3>Ouvert</h3><p>Du mardi au samedi<br>12 h à 14 h, 19 h à 22 h</p></div>
+    <div><h3>Réserver</h3><p class="grand">01 99 00 12 34</p></div>
+  </section>
+</main>
+<footer>Restaurant fictif, imaginé par Boris Bernardi. <a href="../../index.html" target="_top">Retour au portfolio</a></footer>
+</body>
+</html>

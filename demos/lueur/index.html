@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lueur, site de démonstration</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23b4553a'/%3E%3Ctext x='16' y='23' font-size='20' font-family='serif' text-anchor='middle' fill='white'%3EL%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="ronde" viewBox="0 0 200 420"><path d="M100 0V150" stroke="#e9dcd2" stroke-width="2.5"/><rect x="90" y="140" width="20" height="18" rx="3" fill="#e9dcd2"/><circle class="abat" cx="100" cy="212" r="58"/></symbol>
+  <symbol id="heron" viewBox="0 0 200 420"><path d="M132 408V120C132 60 60 52 56 96" fill="none" stroke="#e9dcd2" stroke-width="6" stroke-linecap="round"/><ellipse cx="132" cy="409" rx="42" ry="7" fill="#e9dcd2"/><path class="abat" d="M14 148C16 78 96 78 98 148Z"/></symbol>
+  <symbol id="galet" viewBox="0 0 200 420"><rect x="10" y="352" width="180" height="10" rx="2" fill="#8d5a48"/><path d="M30 362V416M170 362V416" stroke="#8d5a48" stroke-width="7"/><path d="M100 352V312" stroke="#e9dcd2" stroke-width="8"/><ellipse cx="100" cy="350" rx="30" ry="7" fill="#e9dcd2"/><ellipse class="abat" cx="100" cy="270" rx="66" ry="48"/></symbol>
+</svg>
+
+<header><a class="marque" href="#haut">Lueur</a><nav><a href="#collection">Collection</a></nav></header>
+<main id="haut">
+  <section class="piece">
+    <div class="texte">
+      <h1>Allumez, pour voir</h1>
+      <p>Touchez une lampe pour l’essayer dans la pièce.</p>
+    </div>
+    <div class="lampes">
+      <div><input type="checkbox" id="l1"><label for="l1"><svg><use href="#ronde"/></svg><span>Ronde <b>129 €</b></span></label></div>
+      <div><input type="checkbox" id="l2" checked><label for="l2"><svg><use href="#heron"/></svg><span>Héron <b>189 €</b></span></label></div>
+      <div><input type="checkbox" id="l3"><label for="l3"><svg><use href="#galet"/></svg><span>Galet <b>69 €</b></span></label></div>
+    </div>
+  </section>
+
+  <section class="collection" id="collection">
+    <h2>Une lumière pour chaque pièce</h2>
+    <fieldset>
+      <legend>Montrer</legend>
+      <input type="radio" name="piece" id="tout" checked><label for="tout">Tout</label>
+      <input type="radio" name="piece" id="salon"><label for="salon">Salon</label>
+      <input type="radio" name="piece" id="chambre"><label for="chambre">Chambre</label>
+      <input type="radio" name="piece" id="bureau"><label for="bureau">Bureau</label>
+    </fieldset>
+    <ul>
+      <li class="salon" style="--c:#ffd9bd"><svg><use href="#ronde"/></svg><h3>Ronde, opale</h3><p>129 €</p></li>
+      <li class="bureau" style="--c:#e4573d"><svg><use href="#heron"/></svg><h3>Héron, corail</h3><p>189 €</p></li>
+      <li class="chambre" style="--c:#f3a7a0"><svg><use href="#galet"/></svg><h3>Galet, rose</h3><p>69 €</p></li>
+      <li class="chambre" style="--c:#9cc7b4"><svg><use href="#ronde"/></svg><h3>Ronde, sauge</h3><p>139 €</p></li>
+      <li class="salon" style="--c:#f6ead9"><svg><use href="#heron"/></svg><h3>Héron, lin</h3><p>179 €</p></li>
+      <li class="bureau" style="--c:#7fa6d9"><svg><use href="#galet"/></svg><h3>Galet, bleu</h3><p>74 €</p></li>
+    </ul>
+  </section>
+</main>
+<footer>Boutique fictive, imaginée par Boris Bernardi. <a href="../../index.html" target="_top">Retour au portfolio</a></footer>
+</body>
+</html>
