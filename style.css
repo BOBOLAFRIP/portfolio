@@ -176,10 +176,10 @@ iframe { display: block; width: 100%; height: 100%; border: 0; }
 .piece { transform-box: fill-box; transform-origin: center; }
 
 /* Déroulement */
-.deroule { background: #fff; padding-block: clamp(3.5rem, 8vw, 7rem); }
+.deroule { background: var(--encre); color: #fff; padding-block: clamp(3.5rem, 8vw, 7rem); }
 .deroule ol { list-style: none; margin: clamp(2rem, 5vw, 4rem) 0 0; padding: 0; display: grid; gap: 2.5rem 3rem; counter-reset: etape; }
 .deroule li { counter-increment: etape; }
-.deroule li::before { content: counter(etape); box-sizing: border-box; display: grid; place-items: center; width: 6.5rem; aspect-ratio: 1; margin-bottom: 1.4rem; padding-top: .12em; font: 800 3.6rem/1 var(--titres); background: var(--jaune); border-radius: 50%; }
+.deroule li::before { content: counter(etape); box-sizing: border-box; display: grid; place-items: center; width: 6.5rem; aspect-ratio: 1; margin-bottom: 1.4rem; padding-top: .12em; font: 800 3.6rem/1 var(--titres); color: var(--encre); background: var(--jaune); border-radius: 50%; }
 .deroule li:nth-child(2)::before { background: var(--rose); border-radius: 999px 999px 0 0; }
 .deroule li:nth-child(3)::before { background: var(--feu); border-radius: 0; }
 .deroule li h3 { margin-bottom: .6rem; }
@@ -304,15 +304,14 @@ iframe { display: block; width: 100%; height: 100%; border: 0; }
 }
 @media (prefers-reduced-motion: no-preference) and (min-width: 900px) and (min-height: 600px) {
   @supports (animation-timeline: view()) {
-    /* La caméra plonge dans l'œil, dont le noir devient le fond du premier projet. */
+    /* La caméra plonge dans l'œil, dont le noir devient le fond des trois étapes. */
     .ouverture { height: 260vh; view-timeline: --plongee block; }
     .plateau { position: sticky; top: 0; height: 100vh; }
     h1 { position: relative; z-index: 1; animation: inerte linear both; animation-timeline: --plongee; animation-range: contain 0% contain 8%; }
-    .projets { position: relative; z-index: 1; margin-top: -60vh; }
+    .deroule { position: relative; z-index: 1; margin-top: -80vh; min-height: 100vh; display: grid; align-items: center; }
     .lettres svg { animation: none; }
     .lettres { transform-origin: calc((100% - 6.4vw) * .35417 + 1.6vw) 50%; animation: plonge linear both; animation-timeline: --plongee; animation-range: contain 0% contain 74%; }
     .reflet { animation: efface linear both; animation-timeline: --plongee; animation-range: contain 14% contain 36%; }
-    .pupille { animation: noircit linear both; animation-timeline: --plongee; animation-range: contain 36% contain 60%; }
     nav, .promesse { animation: efface linear both; animation-timeline: --plongee; animation-range: contain 4% contain 30%; }
     .metamorphose { height: 230vh; view-timeline: --scene block; }
     .colle { position: sticky; top: 0; height: 100vh; padding-block: 0; align-content: center; }
@@ -326,7 +325,6 @@ iframe { display: block; width: 100%; height: 100%; border: 0; }
 @keyframes plonge { 0% { transform: none; animation-timing-function: ease-in; } 45% { transform: scale(3.2) rotate(-7deg); animation-timing-function: ease-in; } 100% { transform: scale(42) rotate(-14deg); } }
 @keyframes efface { to { opacity: 0; pointer-events: none; } }
 @keyframes inerte { to { pointer-events: none; } }
-@keyframes noircit { to { fill: #15110b; } }
 @keyframes piece { 0%, 100% { transform: perspective(1400px) rotateY(-58deg) rotateZ(-8deg); } 50% { transform: perspective(1400px) rotateY(58deg) rotateZ(8deg); } }
 @keyframes tourne { to { rotate: 1turn; } }
 @keyframes onde { from { scale: .55; opacity: 1; } to { scale: 1.25; opacity: 0; } }
