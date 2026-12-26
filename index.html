@@ -4,66 +4,82 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Boris Bernardi, développeur web</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2354203a'/%3E%3Ctext x='16' y='23' font-size='20' font-family='serif' text-anchor='middle' fill='white'%3EB%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23ff5533'/%3E%3Ctext x='16' y='23' font-size='20' font-family='serif' text-anchor='middle' fill='white'%3EB%3C/text%3E%3C/svg%3E">
 <meta name="description" content="Boris Bernardi, développeur web HTML5 et CSS. Des sites clairs, qui s’adaptent à tous les écrans.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header class="entete">
-  <div>
-    <h1><span>Boris</span> <span>Bernardi</span></h1>
-    <p class="metier">Développeur web HTML5 et CSS</p>
+<header class="ouverture"><div class="plateau">
+  <nav aria-label="Navigation"><strong>Boris Bernardi</strong><a href="#projets">Projets</a><a href="#demos">Démos</a><a href="#contact">Contact</a></nav>
+  <h1><span class="invisible">Boris Bernardi, développeur web</span>
+    <span class="lettres" aria-hidden="true">
+      <svg style="--w:200;--sx:-30vw;--sy:-20vh;--sr:-70deg" viewBox="0 0 200 280"><rect x="0" y="0" width="80" height="280" class="encre" style="--dx:-300px;--dy:-420px;--r:-90deg"/><path d="M80 0H115A70 70 0 0 1 115 140H80Z" class="jaune" style="--dx:260px;--dy:-500px;--r:180deg"/><path d="M80 140H130A70 70 0 0 1 130 280H80Z" class="rose" style="--dx:-160px;--dy:460px;--r:-160deg"/></svg>
+      <svg style="--w:280;--sx:-8vw;--sy:-45vh;--sr:120deg" viewBox="0 0 280 280"><path d="M140 0A140 140 0 0 0 140 280Z" class="blanc" style="--dx:-420px;--dy:300px;--r:-180deg"/><path d="M140 0A140 140 0 0 1 140 280Z" class="bleu" style="--dx:380px;--dy:-420px;--r:180deg"/><g class="regard"><g class="oeil"><circle class="encre pupille" cx="140" cy="140" r="62"/><circle class="blanc reflet" cx="162" cy="120" r="17"/></g></g></svg>
+      <svg style="--w:200;--sx:4vw;--sy:-15vh;--sr:-150deg" viewBox="0 0 200 280"><rect x="0" y="0" width="80" height="280" class="jaune" style="--dx:120px;--dy:520px;--r:120deg"/><path d="M80 0H125A75 75 0 0 1 125 150H80Z" class="encre" style="--dx:-280px;--dy:-460px;--r:-200deg"/><path d="M80 150H128L200 280H112L80 222Z" class="blanc" style="--dx:420px;--dy:320px;--r:140deg"/></svg>
+      <svg style="--w:80;--sx:14vw;--sy:-55vh;--sr:200deg" viewBox="0 0 80 280"><circle cx="40" cy="40" r="40" class="rose" style="--dx:0px;--dy:-620px;--r:0deg"/><rect x="0" y="92" width="80" height="188" class="bleu" style="--dx:60px;--dy:480px;--r:90deg"/></svg>
+      <svg style="--w:200;--sx:30vw;--sy:-25vh;--sr:80deg" viewBox="0 0 200 280"><path d="M192 40H90A50 50 0 0 0 90 140H101" fill="none" stroke-width="80" class="trait-blanc" style="--dx:480px;--dy:-380px;--r:160deg"/><path d="M100 140H110A50 50 0 0 1 110 240H8" fill="none" stroke-width="80" class="trait-encre" style="--dx:420px;--dy:460px;--r:-140deg"/></svg>
+    </span>
+  </h1>
+  <div class="promesse">
+    <p class="phrase">Des sites qui donnent envie de pousser la porte.</p>
+    <div>
+      <p>Développeur web HTML5 et CSS, je crée des sites pour les commerces, les artisans et tous ceux qui ont quelque chose à montrer.</p>
+      <p class="liens"><a class="bouton" href="#projets">Voir mes projets</a> <a href="#contact">Me contacter</a></p>
+    </div>
   </div>
-  <div class="accroche">
-    <p>Je crée des sites clairs et soignés, qui s’adaptent à l’écran de vos clients.</p>
-    <p class="actions">
-      <a class="bouton" href="mailto:borisbernardi@icloud.com">Écrire un e-mail</a>
-      <a class="lien" href="tel:+33788599438">07&nbsp;88&nbsp;59&nbsp;94&nbsp;38</a>
-    </p>
-  </div>
-</header>
+</div></header>
 
 <main>
-  <section class="contenu projets" aria-labelledby="titre-projets">
-    <h2 id="titre-projets">Mes réalisations</h2>
+  <section class="projets" id="projets" aria-labelledby="titre-projets">
+    <h2 class="invisible" id="titre-projets">Mes réalisations</h2>
 
-    <article class="phare">
-      <a class="capture" href="https://bobolafrip.github.io/comptoir-dor/" tabindex="-1" aria-hidden="true">
-        <img src="images/comptoir-ordi.webp" width="1680" height="1050" alt="">
-        <img class="mobile" src="images/comptoir-tel.webp" width="585" height="1170" alt="">
-      </a>
-      <div>
+    <article class="monde or">
+      <div class="texte">
         <h3>Le Comptoir d’Or</h3>
-        <p>Site d’achat et de vente d’or, pour des boutiques à Versailles, Paris 17 et Saint-Quentin-en-Yvelines.</p>
-        <ul>
-          <li>Cours de l’or, de l’argent et du platine en direct</li>
-          <li>Estimation en ligne selon le titre et le poids</li>
-          <li>Prise de rendez-vous et 39 pages, dont une par boutique</li>
-        </ul>
+        <p>Acheter et vendre de l’or à Versailles, Paris 17 et Saint-Quentin-en-Yvelines. Le visiteur estime ses bijoux en ligne, au cours du jour, puis prend rendez-vous.</p>
+        <p class="chiffre"><b style="--fin:39"><span class="invisible">39</span></b> pages, et le cours de trois métaux en direct</p>
+        <p class="liens"><a class="bouton" href="https://bobolafrip.github.io/comptoir-dor/">Voir le site</a> <a href="https://github.com/BOBOLAFRIP/comptoir-dor">Voir le code</a></p>
         <p class="etat">Version de présentation, avant l’ouverture sur son adresse définitive.</p>
-        <p class="liens"><a href="https://bobolafrip.github.io/comptoir-dor/">Voir le site</a> <a href="https://github.com/BOBOLAFRIP/comptoir-dor">Voir le code</a></p>
       </div>
+      <div class="relief"><span class="decor" aria-hidden="true"></span><div class="bascule"><div class="plan">
+        <img src="images/comptoir-ordi.webp" width="1680" height="1050" alt="Page d’estimation du site Le Comptoir d’Or">
+        <img class="mobile" src="images/comptoir-tel.webp" width="585" height="1170" alt="Le même site sur téléphone">
+      </div></div><span class="zones" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
     </article>
 
-    <article>
-      <a class="capture" href="https://bobolafrip.github.io/1formaclic/configurateur.html" tabindex="-1" aria-hidden="true"><img src="images/formaclic-ordi.webp" width="1680" height="1050" alt="" loading="lazy"></a>
-      <h3>1Formaclic</h3>
-      <p>Montage et réparation d’ordinateurs à Rambouillet. Le configurateur propose 259 composants, vérifie leur compatibilité et estime la consommation du PC.</p>
-      <p class="liens"><a href="https://bobolafrip.github.io/1formaclic/">Voir le site</a> <a href="https://github.com/BOBOLAFRIP/1formaclic">Voir le code</a></p>
+    <article class="monde pc">
+      <div class="texte">
+        <h3>1Formaclic</h3>
+        <p>Un atelier de montage et de réparation d’ordinateurs à Rambouillet. On compose son PC pièce par pièce : le site vérifie que tout est compatible.</p>
+        <p class="chiffre"><b style="--fin:259"><span class="invisible">259</span></b> composants à combiner</p>
+        <p class="liens"><a class="bouton" href="https://bobolafrip.github.io/1formaclic/">Voir le site</a> <a href="https://github.com/BOBOLAFRIP/1formaclic">Voir le code</a></p>
+      </div>
+      <div class="relief"><span class="decor" aria-hidden="true"></span><div class="bascule"><div class="plan">
+        <img src="images/formaclic-ordi.webp" width="1680" height="1050" alt="Configurateur de PC du site 1Formaclic" loading="lazy">
+      </div></div><span class="zones" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
     </article>
 
-    <article>
-      <a class="capture" href="https://bobolafrip.github.io/1formaclic-mobile/guide.html" tabindex="-1" aria-hidden="true"><img src="images/mobile-ordi.webp" width="1680" height="1050" alt="" loading="lazy"></a>
-      <h3>1Formaclic Mobile</h3>
-      <p>Conseil pour bien choisir son smartphone. Le guide pose quelques questions, puis retient trois modèles parmi les 98 du catalogue.</p>
-      <p class="liens"><a href="https://bobolafrip.github.io/1formaclic-mobile/">Voir le site</a> <a href="https://github.com/BOBOLAFRIP/1formaclic-mobile">Voir le code</a></p>
+    <article class="monde sable">
+      <div class="texte">
+        <h3>1Formaclic Mobile</h3>
+        <p>Choisir son smartphone sans se tromper. On donne son budget et ses priorités, le guide retient trois modèles, neufs ou reconditionnés.</p>
+        <p class="chiffre"><b style="--fin:98"><span class="invisible">98</span></b> smartphones comparés</p>
+        <p class="liens"><a class="bouton" href="https://bobolafrip.github.io/1formaclic-mobile/">Voir le site</a> <a href="https://github.com/BOBOLAFRIP/1formaclic-mobile">Voir le code</a></p>
+      </div>
+      <div class="relief"><span class="decor" aria-hidden="true"></span><div class="bascule"><div class="plan">
+        <img src="images/mobile-ordi.webp" width="1680" height="1050" alt="Guide d’achat du site 1Formaclic Mobile" loading="lazy">
+        <img class="mobile" src="images/mobile-tel.webp" width="585" height="1170" alt="Le même site sur téléphone" loading="lazy">
+      </div></div><span class="zones" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
     </article>
-
-    <p class="techno">Ces trois sites sont construits en HTML, CSS et JavaScript. <a href="https://github.com/BOBOLAFRIP">Tout mon code sur GitHub</a></p>
   </section>
 
-  <section class="demo" aria-labelledby="titre-demo">
+  <div class="bandes" aria-hidden="true">
+    <p>Commerces <i class="rond bleu"></i> Restaurants <i class="demi jaune"></i> Artisans <i class="rond blanc"></i> Commerces</p>
+    <p>Boutiques <i class="quart encre"></i> Ateliers <i class="rond jaune"></i> Services <i class="demi bleu"></i> Boutiques</p>
+  </div>
+
+  <section class="demo" id="demos" aria-labelledby="titre-demo">
     <div class="contenu">
       <h2 id="titre-demo">Et pour votre métier ?</h2>
       <div class="reglages">
@@ -149,11 +165,10 @@
 </main>
 
 <footer class="contact" id="contact">
-  <div class="contenu">
-    <h2>Parlons de votre site</h2>
-    <p><a href="mailto:borisbernardi@icloud.com">borisbernardi@icloud.com</a></p>
-    <p><a href="tel:+33788599438">07&nbsp;88&nbsp;59&nbsp;94&nbsp;38</a></p>
-  </div>
+  <h2>On parle du vôtre ?</h2>
+  <p class="numero"><a href="tel:+33788599438">07&nbsp;88&nbsp;59&nbsp;94&nbsp;38</a></p>
+  <p class="courriel"><a href="mailto:borisbernardi@icloud.com">borisbernardi@icloud.com</a> <a href="https://github.com/BOBOLAFRIP">Mon GitHub</a></p>
+  <div class="formes" aria-hidden="true"><i class="rond bleu"></i><i class="demi jaune"></i><i class="carre encre"></i><i class="quart rose"></i><i class="rond blanc"></i><i class="demi encre"></i><i class="carre jaune"></i><i class="quart bleu"></i><i class="quart jaune"></i><i class="rond encre"></i><i class="demi rose"></i><i class="rond jaune"></i><i class="quart encre"></i><i class="carre bleu"></i><i class="rond rose"></i><i class="demi blanc"></i></div>
 </footer>
 
 </body>
